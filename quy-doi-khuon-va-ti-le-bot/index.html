@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quy đổi khuôn bánh và tỉ lệ bột — tính hệ số theo diện tích</title>
+<meta name="description" content="Công cụ tính hệ số đổi khuôn tròn, vuông, chữ nhật theo diện tích đáy và tỉ lệ phần trăm theo bột: nhập lượng cũ, nhận lượng mới theo gam.">
+<link rel="canonical" href="https://pizazz.click/quy-doi-khuon-va-ti-le-bot/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1934454305970765" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site"><div class="wrap"><a class="brand" href="/"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="11" r="5" fill="#ff8fb5"/><circle cx="21" cy="27" r="9" fill="#f6dbe8"/><circle cx="32" cy="21" r="10" fill="#f6dbe8"/><circle cx="43" cy="27" r="9" fill="#f6dbe8"/><rect x="13" y="27" width="38" height="11" rx="5" fill="#f6dbe8"/><path d="M17 38 L47 38 L43 57 Q42.5 59 40 59 L24 59 Q21.5 59 21 57 Z" fill="#ffffff"/><rect x="25" y="40" width="2.5" height="15" rx="1" fill="#c25a8a"/><rect x="31" y="40" width="2.5" height="16" rx="1" fill="#c25a8a"/><rect x="37" y="40" width="2.5" height="15" rx="1" fill="#c25a8a"/></svg>Làm bánh tại nhà cho người mới</a><p class="tagline">Bột, trứng, đường — và một mẻ bánh ăn được ngay lần đầu.</p></div></header>
+<nav class="main" aria-label="Điều hướng chính"><ul>
+<li><a href="/">Trang chủ</a></li>
+<li><a href="/banh-khong-can-lo/">Bánh không cần lò</a></li>
+<li><a href="/banh-truyen-thong/">Bánh truyền thống &amp; tráng miệng</a></li>
+<li><a href="/cookie-banh-quy/">Cookie &amp; bánh quy</a></li>
+<li><a href="/dung-cu-ky-thuat-co-ban/">Dụng cụ &amp; kỹ thuật cơ bản</a></li>
+<li><a href="/quy-doi-khuon-va-ti-le-bot/">Quy đổi khuôn &amp; tỉ lệ bột</a></li>
+<li><a href="/gioi-thieu/">Giới thiệu</a></li>
+<li><a href="/lien-he/">Liên hệ</a></li>
+</ul></nav>
+<main>
+<p class="breadcrumb"><a href="/">Trang chủ</a> / <a href="/dung-cu-ky-thuat-co-ban/">Dụng cụ &amp; kỹ thuật cơ bản</a></p>
+<h1>Quy đổi khuôn bánh và tỉ lệ bột</h1>
+<p>Tác giả: <a href="/tac-gia/">Nguyễn Trung Đức</a></p>
+<p class="meta">Cập nhật: 30/12/2026</p>
+<p>Công thức ghi khuôn tròn 20 cm mà nhà bạn chỉ có khuôn vuông 20 cm, hai khuôn nghe giống nhau nhưng diện tích đáy lệch nhau khoảng 27%. Đổ nguyên lượng bột cũ vào khuôn rộng hơn thì lớp bột mỏng đi, bánh chín nhanh và dễ khô. Trang này tính giúp hệ số đổi khuôn theo diện tích đáy, nhân sẵn từng nguyên liệu theo gam, và đổi một công thức thành tỉ lệ phần trăm theo bột để bạn chia nửa mẻ hay nhân đôi mà vị không lệch.</p>
+<h2>Cách tính, nói ngắn gọn</h2>
+<p>Khuôn tròn lấy diện tích đáy bằng π nhân bình phương bán kính, bán kính là một nửa đường kính trong lòng khuôn. Khuôn vuông và chữ nhật lấy chiều dài nhân chiều rộng trong lòng khuôn. Hệ số đổi khuôn bằng diện tích khuôn mới chia diện tích khuôn cũ, rồi mọi nguyên liệu nhân với cùng hệ số đó để độ dày lớp bột giữ nguyên như công thức gốc. Cách so diện tích này chỉ đúng khi hai khuôn có thành thẳng và chiều cao tương đương; khuôn loaf thành nghiêng, khuôn bundt có ống giữa và nồi cơm điện lòng cong chỉ nên dùng hệ số làm ước lượng, rồi kiểm tra độ chín sớm hơn mốc trong bài.</p>
+<p>Đổ bột khoảng một nửa khuôn, tối đa khoảng hai phần ba chiều cao khuôn, để bánh còn chỗ nở mà không tràn. Trứng là nguyên liệu khó chia nhất: thay vì đoán nửa quả, đập trứng, đánh tan rồi cân đúng số gam hệ số yêu cầu. Bột nở và muối nở cũng nhân theo hệ số như nguyên liệu khác, nhưng làm tròn tới phần tư thìa cà phê gần nhất vì cân nhà bếp khó cân chính xác vài phần mười gam.</p>
+<h2>Máy tính đổi khuôn</h2>
+<p>Chọn hình khuôn trong công thức và khuôn nhà bạn có, nhập số đo trong lòng khuôn theo cm. Phần nguyên liệu sửa tên và lượng tùy công thức của bạn, đơn vị giữ nguyên gam hoặc ml như bạn nhập.</p>
+<div class="tool-box">
+<fieldset><legend>Khuôn trong công thức</legend>
+<label>Hình khuôn <select id="old-shape"><option value="round">Tròn</option><option value="square">Vuông</option><option value="rect">Chữ nhật / loaf</option></select></label>
+<label>Đường kính hoặc cạnh (cm) <input id="old-a" type="number" min="1" step="0.5" value="20"></label>
+<label id="old-b-wrap" hidden>Chiều còn lại (cm) <input id="old-b" type="number" min="1" step="0.5" value="10"></label>
+<label>Số khuôn <input id="old-n" type="number" min="1" step="1" value="1"></label>
+</fieldset>
+<fieldset><legend>Khuôn nhà bạn</legend>
+<label>Hình khuôn <select id="new-shape"><option value="round">Tròn</option><option value="square" selected>Vuông</option><option value="rect">Chữ nhật / loaf</option></select></label>
+<label>Đường kính hoặc cạnh (cm) <input id="new-a" type="number" min="1" step="0.5" value="20"></label>
+<label id="new-b-wrap" hidden>Chiều còn lại (cm) <input id="new-b" type="number" min="1" step="0.5" value="10"></label>
+<label>Số khuôn <input id="new-n" type="number" min="1" step="1" value="1"></label>
+</fieldset>
+<p id="pan-result" class="tool-result" aria-live="polite"></p>
+<div class="table-wrap"><table><thead><tr><th>Nguyên liệu</th><th>Lượng cũ (g hoặc ml)</th><th>Lượng mới</th></tr></thead>
+<tbody id="ing-rows"></tbody></table></div>
+<p class="note">Hệ số lớn hơn 1,6 hoặc nhỏ hơn 0,6 thường làm thời gian nướng lệch nhiều: lớp bột giữ nguyên độ dày nhưng tổng khối bột thay đổi hẳn. Trường hợp đó nên nướng thử một mẻ, ghi kết quả vào <a href="/mau-in/">nhật ký thử bánh</a> rồi mới làm mẻ lớn.</p>
+</div>
+<h2>Ví dụ tính sẵn để đối chiếu</h2>
+<div class="table-wrap"><table><thead><tr><th>Đổi từ</th><th>Sang</th><th>Diện tích đáy</th><th>Hệ số nhân</th></tr></thead><tbody>
+<tr><td>Tròn 15 cm</td><td>Tròn 18 cm</td><td>177 cm² → 254 cm²</td><td>1,44</td></tr>
+<tr><td>Tròn 20 cm</td><td>Vuông 20 cm</td><td>314 cm² → 400 cm²</td><td>1,27</td></tr>
+<tr><td>Vuông 20 cm</td><td>Chữ nhật 30 × 20 cm</td><td>400 cm² → 600 cm²</td><td>1,50</td></tr>
+<tr><td>Tròn 18 cm</td><td>Tròn 15 cm</td><td>254 cm² → 177 cm²</td><td>0,69</td></tr>
+</tbody></table></div>
+<p>Áp hệ số 1,27 của ví dụ tròn 20 cm sang vuông 20 cm vào một mẻ bột có 180 g bột mì, 100 g đường, 120 g bơ và khoảng 50 g trứng đã đánh tan: lượng mới lần lượt là 229 g bột, 127 g đường, 153 g bơ và 64 g trứng. Nhiệt lò giữ nguyên như công thức gốc vì độ dày lớp bột không đổi, thời gian nướng kiểm tra sớm hơn vài phút ở lần đầu dùng khuôn mới.</p>
+<h2>Tỉ lệ phần trăm theo bột</h2>
+<p>Thợ làm bánh chuyên nghiệp viết công thức theo tỉ lệ phần trăm của bột: tổng lượng bột luôn là 100%, mỗi nguyên liệu khác bằng khối lượng của nó chia khối lượng bột rồi nhân 100. Tổng các phần trăm vì vậy vượt 100% là chuyện bình thường. Viết theo tỉ lệ thì mẻ lớn hay nhỏ đều giữ đúng quan hệ đường, bơ, trứng so với bột, và nhìn một dòng tỉ lệ là biết công thức thiên giòn hay thiên mềm.</p>
+<div class="tool-box">
+<label>Lượng bột của mẻ bạn muốn làm (g) <input id="flour-g" type="number" min="1" step="5" value="90"></label>
+<div class="table-wrap"><table><thead><tr><th>Nguyên liệu</th><th>Tỉ lệ theo bột (%)</th><th>Lượng cần (g)</th></tr></thead>
+<tbody id="pct-rows"></tbody></table></div>
+<p>Muốn đổi ngược một công thức sẵn có thành tỉ lệ, lấy lượng từng nguyên liệu chia lượng bột rồi nhân 100. Chẳng hạn mẻ cookie socola trong chuyên mục Cookie dùng 180 g bột mì, 120 g bơ, 100 g đường nâu và 100 g socola chip: tỉ lệ lần lượt là bột 100%, bơ 66,7%, đường 55,6% và socola 55,6%. Chia nửa mẻ chỉ cần đặt lượng bột là 90 g, máy tính phía trên cho ra 60 g bơ, 50 g đường và 50 g socola.</p>
+</div>
+<h2>Giới hạn của phép quy đổi</h2>
+<ul>
+<li>Khuôn bundt, khuôn ống và khuôn muffin nhiều ô không quy đổi theo diện tích đáy được, vì hình dạng khoang chứa bột khác hẳn khuôn phẳng.</li>
+<li>Nồi cơm điện và nồi chiên không dầu có lòng cong, quạt thổi và nhiệt không đều như lò nướng, nên hệ số diện tích chỉ giúp ước lượng lượng bột, còn thời gian phải theo bài viết cho đúng thiết bị.</li>
+<li>Đổi khuôn mà giữ nguyên lượng bột thì độ dày lớp bột thay đổi, thời gian chín thay đổi theo, dù hệ số diện tích tính ra rất gọn.</li>
+<li>Nguyên liệu đong bằng cốc, thìa nên đổi sang gam trước khi nhân hệ số, vì một cốc bột xúc đầy và xúc vơi lệch nhau đủ làm bánh khác hẳn.</li>
+</ul>
+<p>Đọc thêm phần chọn chất liệu và kích cỡ khuôn ở bài <a href="/chon-khuon-banh/">Chọn khuôn bánh: tròn, loaf, muffin, bundt dùng cho món nào</a>, và phần cân đong cơ bản ở bài <a href="/dung-cu-lam-banh-toi-thieu-cho-nguoi-moi/">Dụng cụ làm bánh tối thiểu cho người mới bắt đầu</a>.</p>
+<h2>Nguồn tham khảo</h2>
+<ol class="sources">
+<li>King Arthur Baking, "Your complete guide to baking pans" — chất liệu khuôn ảnh hưởng độ vàng và dẫn nhiệt: <a href="https://www.kingarthurbaking.com/blog/2023/06/05/your-complete-guide-to-baking-pans">https://www.kingarthurbaking.com/blog/2023/06/05/your-complete-guide-to-baking-pans</a></li>
+<li>Sally's Baking Addiction, "Cake Pan Sizes &amp; Conversions" — thể tích khuôn, mức đổ bột khoảng một nửa tới hai phần ba khuôn, cách đo thể tích bằng nước: <a href="https://sallysbakingaddiction.com/cake-pan-sizes/">https://sallysbakingaddiction.com/cake-pan-sizes/</a></li>
+<li>King Arthur Baking, "What is baker's math, and how can I use it in my everyday bread baking?" — tổng lượng bột luôn là 100%, nguyên liệu khác tính theo tỉ lệ với bột: <a href="https://www.kingarthurbaking.com/comment/589416">https://www.kingarthurbaking.com/comment/589416</a></li>
+</ol>
+<script>
+(function(){
+var ings=[["Bột mì",180],["Đường",100],["Bơ",120],["Trứng đã đánh tan",50],["Sữa hoặc nước",60],["Socola chip / hạt",100]];
+var pcts=[["Bơ",66.7],["Đường nâu",55.6],["Socola chip",55.6],["Trứng đã đánh tan",27.8]];
+function area(p){var s=document.getElementById(p+"-shape").value,a=parseFloat(document.getElementById(p+"-a").value)||0,b=parseFloat(document.getElementById(p+"-b").value)||0,n=parseFloat(document.getElementById(p+"-n").value)||1;var one=s==="round"?Math.PI*a*a/4:(s==="square"?a*a:a*b);return one*n;}
+function fmt(x){return x.toLocaleString("vi-VN",{maximumFractionDigits:1});}
+function build(){
+ var tb=document.getElementById("ing-rows");tb.innerHTML="";
+ ings.forEach(function(r,i){var tr=document.createElement("tr");
+  tr.innerHTML='<td><input data-ing-name="'+i+'" value="'+r[0]+'" aria-label="Tên nguyên liệu"></td><td><input data-ing-amt="'+i+'" type="number" min="0" step="1" value="'+r[1]+'" aria-label="Lượng cũ"></td><td data-ing-out="'+i+'"></td>';tb.appendChild(tr);});
+ var pb=document.getElementById("pct-rows");pb.innerHTML="";
+ pcts.forEach(function(r,i){var tr=document.createElement("tr");
+  tr.innerHTML='<td><input data-pct-name="'+i+'" value="'+r[0]+'" aria-label="Tên nguyên liệu"></td><td><input data-pct-val="'+i+'" type="number" min="0" step="0.1" value="'+r[1]+'" aria-label="Tỉ lệ phần trăm"></td><td data-pct-out="'+i+'"></td>';pb.appendChild(tr);});
+}
+function calc(){
+ ["old","new"].forEach(function(p){document.getElementById(p+"-b-wrap").hidden=document.getElementById(p+"-shape").value!=="rect";});
+ var oa=area("old"),na=area("new"),f=oa>0?na/oa:0;
+ document.getElementById("pan-result").textContent=oa>0&&na>0?("Diện tích đáy: "+fmt(oa)+" cm² → "+fmt(na)+" cm². Hệ số nhân mọi nguyên liệu: "+f.toLocaleString("vi-VN",{maximumFractionDigits:2})+"."):"Nhập số đo khuôn lớn hơn 0 để xem hệ số.";
+ document.querySelectorAll("[data-ing-amt]").forEach(function(inp){var i=inp.getAttribute("data-ing-amt");var v=parseFloat(inp.value)||0;document.querySelector('[data-ing-out="'+i+'"]').textContent=fmt(v*f);});
+ var flour=parseFloat(document.getElementById("flour-g").value)||0;
+ document.querySelectorAll("[data-pct-val]").forEach(function(inp){var i=inp.getAttribute("data-pct-val");var v=parseFloat(inp.value)||0;document.querySelector('[data-pct-out="'+i+'"]').textContent=fmt(flour*v/100)+" g";});
+}
+build();calc();
+document.addEventListener("input",calc);document.addEventListener("change",calc);
+})();
+</script>
+</main>
+<footer class="site"><div class="wrap"><p><strong>Làm bánh tại nhà cho người mới</strong></p>
+<p><a href="/gioi-thieu/">Giới thiệu</a> · <a href="/lien-he/">Liên hệ</a> · <a href="/chinh-sach-bao-mat/">Chính sách bảo mật</a> · <a href="/mau-in/">Mẫu in được</a> · <a href="/quy-doi-khuon-va-ti-le-bot/">Quy đổi khuôn &amp; tỉ lệ bột</a> · <a href="/tac-gia/">Tác giả</a></p>
+<p>Nội dung trên website chỉ mang tính tham khảo về làm bánh tại nhà, không thay thế tư vấn của chuyên gia dinh dưỡng hay bác sĩ. Người có dị ứng trứng, sữa, lúa mì, đậu phộng hay socola cần tự kiểm tra thành phần trước khi ăn và hỏi ý kiến chuyên gia khi cần.</p></div></footer>
+</body>
+</html>

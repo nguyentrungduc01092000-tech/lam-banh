@@ -48,6 +48,13 @@ footer.site a { color: #7a2a4d; }
 .log-table td { height: 2.2rem; }
 button.print { font-size: 1rem; padding: 0.6rem 1.2rem; background: #8a2f56; color: #fff; border: none; border-radius: 6px; cursor: pointer; }
 button.print:hover { background: #5c1f3d; }
+.tool-box { border: 1px solid #e6c6d6; border-radius: 8px; padding: 1rem; margin: 1rem 0; background: #fffafc; }
+.tool-box fieldset { border: 1px solid #eed3e1; border-radius: 6px; margin: 0 0 1rem; padding: 0.8rem; }
+.tool-box legend { font-weight: 700; color: #7a2a4d; padding: 0 0.3rem; }
+.tool-box label { display: block; margin: 0.5rem 0; }
+.tool-box input, .tool-box select { font: inherit; padding: 0.35rem 0.5rem; border: 1px solid #c9a3b8; border-radius: 5px; max-width: 100%; }
+.tool-box td input { width: 100%; }
+.tool-result { font-weight: 700; color: #7a2a4d; }
 @media (max-width: 480px) {
   body { font-size: 1rem; }
   h1 { font-size: 1.45rem; }
